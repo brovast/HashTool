@@ -1,0 +1,6 @@
+/target/
+/.reasonix/
+*.pdb
+*.tmp
+.DS_Store
+Thumbs.db
